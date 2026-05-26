@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Dataset
+data/
+
+# Model checkpoints
+checkpoints/
+checkpoints_dark_loss/
+checkpoints_finetune/
+
+# Logs
+logs/
+
+# Results
+results/
+results_dark_loss/
+results_finetune/
+test_results_paper/
+
+# Model files
+*.pth
+*.pt
+*.ckpt
+
+# System
+.DS_Store
